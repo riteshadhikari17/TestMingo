@@ -50,4 +50,8 @@ describe('Site Test', () => {
    cy.contains("Logout").click()
   })
 
+  it('Guest Buys Hotsauce', () => {
+
+  })
+
 })
